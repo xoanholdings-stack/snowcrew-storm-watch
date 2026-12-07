@@ -1,0 +1,6 @@
+[
+  { "key": "nyc", "name": "New York City", "lat": 40.7812, "lon": -73.9665 },
+  { "key": "boston", "name": "Boston", "lat": 42.3601, "lon": -71.0589 },
+  { "key": "denver", "name": "Denver", "lat": 39.7392, "lon": -104.9903 },
+  { "key": "minneapolis", "name": "Minneapolis", "lat": 44.9778, "lon": -93.2650, "page": "https://example.com/minneapolis" }
+]

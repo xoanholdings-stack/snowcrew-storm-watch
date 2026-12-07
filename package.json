@@ -1,0 +1,37 @@
+{
+  "name": "snowcrew-storm-watch",
+  "version": "1.0.0",
+  "description": "Tells you when snow is coming to your U.S. cities, from the National Weather Service forecast. No API key, no dependencies.",
+  "type": "module",
+  "bin": {
+    "storm-watch": "storm-watch.mjs"
+  },
+  "files": [
+    "storm-watch.mjs",
+    "cities.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "snow",
+    "weather",
+    "forecast",
+    "national-weather-service",
+    "weather.gov",
+    "snow-removal",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xoanholdings-stack/snowcrew-storm-watch.git"
+  },
+  "homepage": "https://github.com/xoanholdings-stack/snowcrew-storm-watch#readme",
+  "author": "BlockCrew LLC (https://getsnowcrew.com)",
+  "license": "MIT"
+}
